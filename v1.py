@@ -1,4 +1,1 @@
-from marshal import version
-
-
-git --version
+print("versao 2")
